@@ -1,0 +1,13 @@
+extra space leke solve krdo sbse basic method yhi h paper me
+
+agr values change krke kaam chl ske without chaanging the connections toh yhi kro paper me
+
+1 reverse linked list
+2. sort the linkedlist
+3. palindrome
+4. reverse between left and right
+5. remove duplicates from linked list
+6. max_twin_sum
+7. rotate linked list by k places
+
+
